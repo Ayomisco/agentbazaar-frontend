@@ -1,26 +1,210 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
 @import "tailwindcss";
+@source "../components";
+@source "../app";
+
+/* ============================================
+   BAZAAR DESIGN SYSTEM 
+   Aesthetic: Deep Alverse / Clean Horizontal
+   ============================================ */
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* LIGHT MODE (Clean White) */
+  --color-brand: #000000;
+  --color-brand-light: #6B7280;
+  
+  --color-surface-bg: #FFFFFF;
+  --color-surface-card: #F9FAFB;
+  --color-surface-hover: #F3F4F6;
+  
+  --color-border: rgba(0, 0, 0, 0.08);
+  --color-border-strong: rgba(0, 0, 0, 0.15);
+
+  --color-accent-primary: #7C3AED; /* Violet-600 */
+  --color-accent-purple: #8B5CF6;
+  
+  --shadow-glass: 0 4px 20px rgba(0, 0, 0, 0.05);
+  
+  --radius-card: 16px;
+  --radius-button: 9999px; /* Pill shaped */
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+.dark {
+  /* DARK MODE (Matching Alverse Screenshot) */
+  --color-brand: #FFFFFF;
+  --color-brand-light: #9CA3AF; /* Muted gray */
+  
+  --color-surface-bg: #15131D; /* Deep muted purple-black */
+  --color-surface-card: #1C1926; /* Slightly lighter pill background */
+  --color-surface-hover: #262233;
+  
+  --color-border: rgba(255, 255, 255, 0.06);
+  --color-border-strong: rgba(255, 255, 255, 0.12);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-accent-primary: #6D28D9; /* Deep violet for active states */
+
+  --shadow-glass: 0 4px 24px rgba(0, 0, 0, 0.4);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-surface-bg);
+  /* Optional subtle radial gradient for that Alverse depth */
+  background-image: radial-gradient(circle at 15% 50%, rgba(139, 92, 246, 0.03), transparent 25%), radial-gradient(circle at 85% 30%, rgba(139, 92, 246, 0.03), transparent 25%);
+  color: var(--color-brand);
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  min-height: 100vh;
 }
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Inter', sans-serif;
+  letter-spacing: -0.01em;
+}
+
+.font-display { font-family: 'Inter', sans-serif; }
+.font-mono { font-family: 'Space Mono', monospace; }
+.tabular-data { font-variant-numeric: tabular-nums; }
+
+/* -------------------------------------
+   PREMIUM COMPONENTS
+   ------------------------------------- */
+
+.surface-card {
+  background-color: var(--color-surface-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-glass);
+  transition: all 0.2s ease-in-out;
+}
+
+/* Base button properties */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 20px;
+  min-height: 40px;
+  border-radius: var(--radius-button); /* Fully rounded pill */
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn:active { transform: scale(0.97); }
+
+/* Primary Button: High Contrast Pill (matching screenshot's "Create Agent") */
+.btn-primary {
+  background-color: #FFFFFF;
+  color: #000000;
+  border: 1px solid #FFFFFF;
+}
+.btn-primary:hover {
+  background-color: rgba(255, 255, 255, 0.9);
+  transform: translateY(-1px);
+}
+.dark .btn-primary {
+  background-color: #FFFFFF;
+  color: #000000;
+}
+
+/* Brand Button: Purple Pill */
+.btn-brand {
+  background-color: #8B5CF6;
+  color: #FFFFFF;
+  border: 1px solid #8B5CF6;
+}
+.btn-brand:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* Secondary Button: Dark pill with faint border ("Sort By" style) */
+.btn-secondary {
+  background-color: transparent;
+  color: var(--color-brand);
+  border: 1px solid var(--color-border-strong);
+}
+.btn-secondary:hover {
+  background-color: var(--color-surface-hover);
+}
+
+/* Active State Button: Purple Background */
+.btn-active {
+  background-color: var(--color-accent-primary);
+  color: #FFFFFF;
+  border: 1px solid var(--color-accent-primary);
+}
+
+.btn-ghost {
+  color: var(--color-brand-light);
+  background-color: transparent;
+}
+.btn-ghost:hover {
+  color: var(--color-brand);
+}
+
+.btn-icon {
+  width: 40px;
+  padding: 0;
+}
+
+/* -------------------------------------
+   INPUTS & BADGES
+   ------------------------------------- */
+
+.input-base {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 16px;
+  background-color: transparent;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-button);
+  color: var(--color-brand);
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+.input-base::placeholder { color: var(--color-brand-light); opacity: 0.6; }
+.input-base:focus {
+  outline: none;
+  border-color: var(--color-accent-primary);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 24px;
+  padding: 0 10px;
+  border-radius: var(--radius-button);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.badge-purple { background-color: rgba(139, 92, 246, 0.2); color: #C4B5FD; }
+.badge-neutral { background-color: var(--color-surface-hover); color: var(--color-brand); }
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.status-dot.live { background-color: #10B981; }
+.status-dot.paused { background-color: #F59E0B; }
+
+@keyframes slideUpFade {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-enter {
+  animation: slideUpFade 0.4s ease-out forwards;
+}
+
+.stagger-1 { animation-delay: 50ms; }
+.stagger-2 { animation-delay: 100ms; }
