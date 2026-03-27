@@ -14,52 +14,52 @@ export default function PortfolioPage() {
         
         {/* Exact Alverse Header Mimicry */}
         <div className="mb-10">
-          <h1 className="text-[32px] md:text-[40px] font-display font-medium text-[var(--color-brand)] mb-8 tracking-tight">
+          <h1 className="text-[28px] md:text-[36px] lg:text-[40px] font-display font-medium text-[var(--color-brand)] mb-6 tracking-tight">
             My Agents
           </h1>
           
-          <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
-             {/* Left Pill Filters */}
-             <div className="flex flex-wrap items-center gap-4">
-                <button className="h-[44px] px-5 rounded-full border border-[var(--color-border-strong)] bg-transparent text-[14px] font-semibold text-[var(--color-brand)] hover:bg-[var(--color-surface-hover)] transition-colors flex items-center gap-2">
-                  <span>Sort By</span> <span className="text-[var(--color-brand)]">Most Active</span> <span className="text-[10px] ml-1">▼</span>
+          <div className="flex flex-col gap-4">
+             {/* Scrollable filter pills on mobile */}
+             <div className="flex items-center gap-3 overflow-x-auto pb-1 scrollbar-hide">
+                <button className="h-[40px] px-5 shrink-0 rounded-full border border-[var(--color-border-strong)] bg-transparent text-[13px] font-semibold text-[var(--color-brand)] hover:bg-[var(--color-surface-hover)] transition-colors flex items-center gap-2">
+                  Sort: <span>Most Active</span> <span className="text-[10px]">▼</span>
                 </button>
-                <button className="h-[44px] px-5 rounded-full border border-[var(--color-border-strong)] bg-transparent text-[14px] font-semibold text-[var(--color-brand)] hover:bg-[var(--color-surface-hover)] transition-colors flex items-center gap-2">
-                  <span>Execution Status</span> <span className="text-[var(--color-brand)]">All</span> <span className="text-[10px] ml-1">▼</span>
+                <button className="h-[40px] px-5 shrink-0 rounded-full border border-[var(--color-border-strong)] bg-transparent text-[13px] font-semibold text-[var(--color-brand)] hover:bg-[var(--color-surface-hover)] transition-colors flex items-center gap-2">
+                  Status: <span>All</span> <span className="text-[10px]">▼</span>
                 </button>
-                <button className="h-[44px] px-5 rounded-full border border-[var(--color-border-strong)] bg-transparent text-[14px] font-semibold text-[var(--color-brand)] hover:bg-[var(--color-surface-hover)] transition-colors flex items-center gap-2">
-                  <span>Enclosures</span> <span className="text-[var(--color-brand)]">All</span> <span className="text-[10px] ml-1">▼</span>
+                <button className="h-[40px] px-5 shrink-0 rounded-full border border-[var(--color-border-strong)] bg-transparent text-[13px] font-semibold text-[var(--color-brand)] hover:bg-[var(--color-surface-hover)] transition-colors flex items-center gap-2">
+                  Enclosures: <span>All</span> <span className="text-[10px]">▼</span>
                 </button>
-             </div>
 
-             {/* Right View Toggles */}
-             <div className="flex items-center gap-2">
-                <button 
-                  onClick={() => setView('grid')}
-                  className={`w-[44px] h-[44px] rounded-[14px] flex items-center justify-center transition-all ${
-                    view === 'grid' 
-                      ? 'bg-[var(--color-accent-primary)] text-white border-0 shadow-sm' 
-                      : 'bg-transparent text-[var(--color-brand-light)] border border-[var(--color-border-strong)] hover:text-[var(--color-brand)]'
-                  }`}
-                >
-                   <Grid2X2 size={20} strokeWidth={2.5} />
-                </button>
-                <button 
-                  onClick={() => setView('list')}
-                  className={`w-[44px] h-[44px] rounded-[14px] flex items-center justify-center transition-all ${
-                    view === 'list' 
-                      ? 'bg-[var(--color-accent-primary)] text-white border-0 shadow-sm' 
-                      : 'bg-transparent text-[var(--color-brand-light)] border border-[var(--color-border-strong)] hover:text-[var(--color-brand)]'
-                  }`}
-                >
-                   <List size={22} strokeWidth={2.5} />
-                </button>
+                {/* View Toggles – pushed to end of scroll row */}
+                <div className="flex items-center gap-2 ml-auto shrink-0">
+                   <button 
+                     onClick={() => setView('grid')}
+                     className={`w-[40px] h-[40px] rounded-[12px] flex items-center justify-center transition-all ${
+                       view === 'grid' 
+                         ? 'bg-[var(--color-accent-primary)] text-white shadow-sm' 
+                         : 'bg-transparent text-[var(--color-brand-light)] border border-[var(--color-border-strong)]'
+                     }`}
+                   >
+                      <Grid2X2 size={18} strokeWidth={2.5} />
+                   </button>
+                   <button 
+                     onClick={() => setView('list')}
+                     className={`w-[40px] h-[40px] rounded-[12px] flex items-center justify-center transition-all ${
+                       view === 'list' 
+                         ? 'bg-[var(--color-accent-primary)] text-white shadow-sm' 
+                         : 'bg-transparent text-[var(--color-brand-light)] border border-[var(--color-border-strong)]'
+                     }`}
+                   >
+                      <List size={20} strokeWidth={2.5} />
+                   </button>
+                </div>
              </div>
           </div>
         </div>
 
         {/* Empty State Centered Canvas */}
-        <div className="flex-1 flex flex-col items-center justify-center text-center mt-12 md:mt-24 stagger-1">
+        <div className="flex-1 flex flex-col items-center justify-center text-center mt-8 md:mt-20 stagger-1">
            
            {/* Graphic Stacked Cards */}
            <div className="relative w-[300px] h-[200px] mb-12 group perspective-[1000px]">
