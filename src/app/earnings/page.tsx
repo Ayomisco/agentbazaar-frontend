@@ -64,7 +64,7 @@ export default function EarningsPage() {
                            borderColor: i % 2 === 0 ? "rgba(245, 158, 11, 0.1)" : "rgba(16, 185, 129, 0.1)",
                            color: i % 2 === 0 ? "#F59E0B" : "#10B981",
                          }}>
-                      {i % 2 === 0 ? <ArrowDownLeft size={18} md:size={20} strokeWidth={2.5} /> : <ArrowUpRight size={18} md:size={20} strokeWidth={2.5} />}
+                      {i % 2 === 0 ? <ArrowDownLeft size={20} strokeWidth={2.5} /> : <ArrowUpRight size={20} strokeWidth={2.5} />}
                     </div>
                     <div className="min-w-0">
                       <div className="font-semibold text-[14px] md:text-[16px] mb-1 text-[var(--color-brand)] tracking-tight truncate">{i % 2 === 0 ? "x402 Execution Fee" : "Agent Revenue (AlphaTrader)"}</div>

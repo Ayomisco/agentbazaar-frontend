@@ -124,7 +124,7 @@ export default function LandingPage() {
                    }}
                  >
                     <div className="w-8 h-8 md:w-10 md:h-10 rounded-full bg-black/50 border border-white/5 flex items-center justify-center shrink-0" style={{ color: node.color }}>
-                       <node.icon size={16} md:size={20} strokeWidth={2.5}/>
+                       <node.icon size={20} strokeWidth={2.5}/>
                     </div>
                     <div className="text-left min-w-0">
                        <div className="text-[12px] md:text-[14px] font-bold text-white leading-none mb-1 truncate">{node.label}</div>
@@ -152,7 +152,7 @@ export default function LandingPage() {
                ].map((feat, i) => (
                  <div key={i} className="bg-[#1C1826]/40 backdrop-blur-3xl border border-white/5 rounded-[32px] md:rounded-[40px] p-8 md:p-10 shadow-2xl hover:bg-[#1C1826]/60 transition-colors animate-enter" style={{ animationDelay: `${(i+6) * 100}ms` }}>
                     <div className="w-12 h-12 md:w-14 md:h-14 rounded-full bg-[#8B5CF6]/10 border border-[#8B5CF6]/20 flex items-center justify-center mb-6 md:mb-8 text-[#8B5CF6] shadow-inner shrink-0">
-                       <feat.icon size={24} md:size={28} strokeWidth={2.5}/>
+                       <feat.icon size={28} strokeWidth={2.5}/>
                     </div>
                     <h3 className="text-[20px] md:text-[24px] font-display font-medium mb-3 md:mb-4 text-white leading-tight">{feat.title}</h3>
                     <p className="text-[14px] md:text-[16px] font-medium text-white/40 leading-relaxed">{feat.desc}</p>
@@ -167,7 +167,7 @@ export default function LandingPage() {
       <footer className="relative z-10 px-6 lg:px-24 py-16 md:py-20 border-t border-white/5 flex flex-col items-center justify-between gap-8 md:flex-row md:gap-10">
          <div className="flex items-center gap-3">
            <div className="w-8 h-8 md:w-10 md:h-10 rounded-full bg-[#8B5CF6] text-white flex items-center justify-center shadow-lg">
-             <Zap size={16} md:size={20} fill="currentColor" />
+             <Zap size={20} fill="currentColor" />
            </div>
            <span className="font-display font-medium text-[20px] md:text-[24px] tracking-tight text-white">Bazaar Protocol</span>
          </div>

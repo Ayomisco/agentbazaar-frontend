@@ -36,7 +36,7 @@ export default function SettingsPage() {
                          : 'bg-[var(--color-surface-card)] text-[var(--color-brand-light)] border border-[var(--color-border)] hover:bg-[var(--color-surface-hover)]'
                      }`}
                    >
-                      <tab.icon size={18} md:size={20} strokeWidth={2.5} className="shrink-0" />
+                      <tab.icon size={20} strokeWidth={2.5} className="shrink-0" />
                       <span className="truncate">{tab.name}</span>
                    </button>
                 ))}
@@ -72,7 +72,7 @@ export default function SettingsPage() {
 
                  <div className="mt-10 md:mt-12 pt-8 md:pt-10 border-t border-[var(--color-border)] flex justify-end relative z-10">
                     <button className="h-[48px] md:h-[56px] px-8 md:px-12 rounded-full bg-[var(--color-brand)] text-[var(--color-surface-bg)] font-semibold text-[14px] md:text-[15px] shadow-xl hover:scale-[1.02] transition-transform flex items-center gap-3 w-full sm:w-auto justify-center">
-                      <Save size={18} md:size={20} strokeWidth={2.5} /> Save All Changes
+                      <Save size={20} strokeWidth={2.5} /> Save All Changes
                     </button>
                  </div>
               </div>

@@ -43,7 +43,7 @@ export default function StudioBuilder() {
         <div className="h-[72px] md:h-[88px] w-full border-b border-[var(--color-border-strong)] bg-[var(--color-surface-card)]/50 backdrop-blur-md px-4 md:px-8 flex items-center justify-between z-30 shrink-0">
            <div className="flex items-center gap-3 md:gap-6 min-w-0">
               <Link href="/studio" className="w-[36px] h-[36px] md:w-[44px] md:h-[44px] rounded-full border border-[var(--color-border-strong)] flex items-center justify-center hover:bg-[var(--color-surface-hover)] transition-colors text-[var(--color-brand)] shrink-0">
-                <ChevronLeft size={18} md:size={20} />
+                <ChevronLeft size={20} />
               </Link>
               <div className="min-w-0">
                 <h2 className="text-[16px] md:text-[20px] font-display font-medium text-[var(--color-brand)] leading-tight truncate">DeFi Arbitrage Logic</h2>
@@ -59,11 +59,11 @@ export default function StudioBuilder() {
                 <Settings size={18} strokeWidth={2.5} /> <span className="hidden lg:inline">Configure TEE</span>
               </button>
               <button className="h-[36px] md:h-[44px] px-4 md:px-6 rounded-full bg-[var(--color-brand)] text-[var(--color-surface-bg)] text-[13px] md:text-[14px] font-bold shadow-xl hover:scale-105 transition-transform flex items-center gap-2">
-                <Save size={16} md:size={18} strokeWidth={2.5} /> <span className="hidden sm:inline">Compile Logic</span><span className="sm:hidden">Compile</span>
+                <Save size={18} strokeWidth={2.5} /> <span className="hidden sm:inline">Compile Logic</span><span className="sm:hidden">Compile</span>
               </button>
               <div className="w-[1px] h-6 md:h-8 bg-[var(--color-border-strong)] mx-1 md:mx-2 hidden sm:block"></div>
               <button className="h-[36px] md:h-[44px] w-[36px] md:w-auto px-0 md:px-6 rounded-full border border-[#10B981]/30 text-[#10B981] bg-[#10B981]/10 text-[14px] font-bold hover:bg-[#10B981]/20 transition-all flex items-center justify-center gap-2" title="Dry-Run">
-                <Play size={16} md:size={18} strokeWidth={3} /> <span className="hidden lg:inline">Dry-Run</span>
+                <Play size={18} strokeWidth={3} /> <span className="hidden lg:inline">Dry-Run</span>
               </button>
            </div>
         </div>
@@ -73,16 +73,16 @@ export default function StudioBuilder() {
            {/* Floating Palette Overlay (Horizontal Pill Style for Logic Nodes) */}
            <div className="absolute top-4 md:top-8 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2 md:gap-4 bg-[var(--color-surface-card)]/80 backdrop-blur-2xl border border-[var(--color-border-strong)] p-1.5 md:p-2.5 rounded-full shadow-2xl animate-enter stagger-1 max-w-[90vw] md:max-w-none">
               <div className="flex items-center gap-2 px-4 md:px-6 py-1.5 md:py-2 rounded-full border border-[var(--color-border-strong)] bg-[var(--color-surface-bg)]/50 cursor-grab hover:bg-[var(--color-surface-hover)] transition-all shrink-0">
-                <Zap size={16} md:size={18} className="text-[#F59E0B]" strokeWidth={2.5} />
+                <Zap size={18} className="text-[#F59E0B]" strokeWidth={2.5} />
                 <span className="text-[12px] md:text-[13px] font-bold text-[var(--color-brand)] tracking-tight">Trigger</span>
               </div>
               <div className="flex items-center gap-2 px-4 md:px-6 py-1.5 md:py-2 rounded-full border border-[var(--color-border-strong)] bg-[var(--color-surface-bg)]/50 cursor-grab hover:bg-[var(--color-surface-hover)] transition-all shrink-0">
-                <Database size={16} md:size={18} className="text-[#8B5CF6]" strokeWidth={2.5} />
+                <Database size={18} className="text-[#8B5CF6]" strokeWidth={2.5} />
                 <span className="text-[12px] md:text-[13px] font-bold text-[var(--color-brand)] tracking-tight">Enclosure</span>
               </div>
               <div className="w-[1px] h-5 md:h-6 bg-[var(--color-border-strong)] mx-1 shrink-0"></div>
               <Link href="/marketplace" className="h-[32px] md:h-[36px] px-4 md:px-5 rounded-full bg-[#8B5CF6] text-white flex items-center gap-2 text-[11px] md:text-[12px] font-bold hover:opacity-90 transition-opacity shrink-0">
-                <Package size={14} md:size={16} /> <span className="hidden xs:inline">Marketplace</span>
+                <Package size={16} /> <span className="hidden xs:inline">Marketplace</span>
               </Link>
            </div>
 

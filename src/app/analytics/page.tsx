@@ -22,8 +22,8 @@ export default function AnalyticsPage() {
               <div key={i} className={`bg-[var(--color-surface-card)] border border-[var(--color-border)] rounded-[20px] md:rounded-[24px] p-5 md:p-8 min-h-[140px] md:min-h-[170px] flex flex-col justify-between shadow-[0_8px_32px_rgba(0,0,0,0.03)] hover:shadow-[0_12px_48px_rgba(0,0,0,0.06)] hover:border-[var(--color-border-strong)] transition-all`} style={{ animationDelay: `${i*50}ms` }}>
                  <div className="text-[11px] md:text-[13px] font-semibold text-[var(--color-brand-light)] uppercase tracking-widest opacity-60">{s.label}</div>
                  <div className="flex items-center gap-2 md:gap-3 mt-4 mb-2">
-                   {s.trend === 'up' && <ArrowUpRight size={20} md:size={24} strokeWidth={3} className="text-[#10B981] shrink-0" />}
-                   {s.trend === 'neutral' && <Activity size={20} md:size={24} strokeWidth={2.5} className="text-[var(--color-brand-light)] shrink-0" />}
+                   {s.trend === 'up' && <ArrowUpRight size={24} strokeWidth={3} className="text-[#10B981] shrink-0" />}
+                   {s.trend === 'neutral' && <Activity size={24} strokeWidth={2.5} className="text-[var(--color-brand-light)] shrink-0" />}
                    <div className="font-display font-medium text-[28px] md:text-[40px] tracking-tight tabular-data leading-none text-[var(--color-brand)] truncate">{s.value}</div>
                  </div>
                  <div className="text-[12px] md:text-[14px] font-medium text-[var(--color-brand-light)] tracking-tight">
@@ -37,7 +37,7 @@ export default function AnalyticsPage() {
            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-[#8B5CF6] rounded-full blur-[160px] opacity-5 pointer-events-none group-hover:opacity-10 transition-opacity"></div>
            
            <div className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-[var(--color-surface-card)] border border-[var(--color-border-strong)] flex items-center justify-center shadow-lg mb-6 md:mb-8 relative z-10 transition-transform group-hover:scale-110">
-              <BarChart3 size={28} md:size={32} strokeWidth={2} className="text-[var(--color-brand-light)]" />
+              <BarChart3 size={32} strokeWidth={2} className="text-[var(--color-brand-light)]" />
            </div>
            
            <h3 className="font-display font-medium text-[24px] md:text-[28px] mb-4 tracking-tight relative z-10 text-[var(--color-brand)]">Collecting Telemetry</h3>
